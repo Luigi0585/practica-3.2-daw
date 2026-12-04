@@ -4,3 +4,6 @@ Tras haber creado el repositorio desde GitHub, se hace el primer commit, incluye
 
 Se inicia la aplicación y se comprueba el estado de los servicios.
 ![docker](practica-3.2-daw/images/docker.png)
+
+Por último, se entra a Wordpress.
+![wordpress](practica-3.2-daw/images/wordpress.png)
